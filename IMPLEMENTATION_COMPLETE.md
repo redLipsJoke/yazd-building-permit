@@ -141,17 +141,17 @@ GET    /health                    - Server health check
 
 ## 📚 Documentation Provided
 
-| Document | Size | Purpose |
-|----------|------|---------|
-| README.md | ~500 lines | Project overview |
-| CONTRIBUTING.md | ~450 lines | Contribution guide |
-| docs/API.md | ~400 lines | API reference |
-| docs/ARCHITECTURE.md | ~300 lines | System design |
-| docs/SCRUMBAN_PROCESS.md | ~350 lines | Process guide |
-| docs/QUICK_START.md | ~250 lines | Getting started |
-| docs/FAQ.md | ~400 lines | Q&A |
-| PROJECT_SUMMARY.md | ~350 lines | Setup summary |
-| INDEX.md | ~350 lines | Documentation index |
+| Document                 | Size       | Purpose             |
+| ------------------------ | ---------- | ------------------- |
+| README.md                | ~500 lines | Project overview    |
+| CONTRIBUTING.md          | ~450 lines | Contribution guide  |
+| docs/API.md              | ~400 lines | API reference       |
+| docs/ARCHITECTURE.md     | ~300 lines | System design       |
+| docs/SCRUMBAN_PROCESS.md | ~350 lines | Process guide       |
+| docs/QUICK_START.md      | ~250 lines | Getting started     |
+| docs/FAQ.md              | ~400 lines | Q&A                 |
+| PROJECT_SUMMARY.md       | ~350 lines | Setup summary       |
+| INDEX.md                 | ~350 lines | Documentation index |
 
 **Total**: ~3,400 lines of documentation
 

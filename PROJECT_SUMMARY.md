@@ -132,15 +132,15 @@ cat docs/API.md
 
 ## 🔧 Technologies Used
 
-| Technology | Version | Purpose |
-|-----------|---------|---------|
-| Node.js | 14+ | Runtime |
-| Express | 5.x | Web framework |
-| MongoDB | 5.x | Database |
-| Mongoose | 9.x | ODM |
-| Nodemon | 3.x | Dev reload |
-| CORS | 2.x | Cross-origin |
-| dotenv | 17.x | Environment |
+| Technology | Version | Purpose       |
+| ---------- | ------- | ------------- |
+| Node.js    | 14+     | Runtime       |
+| Express    | 5.x     | Web framework |
+| MongoDB    | 5.x     | Database      |
+| Mongoose   | 9.x     | ODM           |
+| Nodemon    | 3.x     | Dev reload    |
+| CORS       | 2.x     | Cross-origin  |
+| dotenv     | 17.x    | Environment   |
 
 ---
 
@@ -220,16 +220,16 @@ cat docs/API.md
 
 ## 📚 Documentation Map
 
-| Document | Read When |
-|----------|-----------|
-| README.md | First time |
-| CONTRIBUTING.md | Before coding |
-| SETUP_COMPLETE.md | To understand what was done |
-| docs/QUICK_START.md | Getting started locally |
-| docs/SCRUMBAN_PROCESS.md | Understanding the workflow |
-| docs/API.md | Developing features |
-| docs/ARCHITECTURE.md | Understanding the system |
-| docs/FAQ.md | When stuck |
+| Document                 | Read When                   |
+| ------------------------ | --------------------------- |
+| README.md                | First time                  |
+| CONTRIBUTING.md          | Before coding               |
+| SETUP_COMPLETE.md        | To understand what was done |
+| docs/QUICK_START.md      | Getting started locally     |
+| docs/SCRUMBAN_PROCESS.md | Understanding the workflow  |
+| docs/API.md              | Developing features         |
+| docs/ARCHITECTURE.md     | Understanding the system    |
+| docs/FAQ.md              | When stuck                  |
 
 ---
 
@@ -325,16 +325,16 @@ git push -u origin feature/register-request
 
 ## 💾 Project Statistics
 
-| Metric | Count |
-|--------|-------|
-| Source files | 8 |
-| Configuration files | 3 |
-| Documentation files | 8 |
-| GitHub templates | 6 |
-| API endpoints | 9 |
-| User stories | 5 |
-| Feature branches | 5 |
-| Total commits | 6+ |
+| Metric              | Count |
+| ------------------- | ----- |
+| Source files        | 8     |
+| Configuration files | 3     |
+| Documentation files | 8     |
+| GitHub templates    | 6     |
+| API endpoints       | 9     |
+| User stories        | 5     |
+| Feature branches    | 5     |
+| Total commits       | 6+    |
 
 ---
 

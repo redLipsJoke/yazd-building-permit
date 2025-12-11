@@ -241,15 +241,15 @@ git push -u origin main
 
 ## 📚 Documentation Index
 
-| Document | Purpose | When to Read |
-|----------|---------|--------------|
-| README.md | Project overview | First time setup |
-| CONTRIBUTING.md | Contribution guidelines | Before committing code |
-| docs/QUICK_START.md | Get running quickly | New team member |
-| docs/SCRUMBAN_PROCESS.md | Scrumban workflow | Team lead/PO |
-| docs/API.md | API reference | Developing features |
-| docs/ARCHITECTURE.md | System design | Understanding system |
-| docs/FAQ.md | Common questions | When stuck |
+| Document                 | Purpose                 | When to Read           |
+| ------------------------ | ----------------------- | ---------------------- |
+| README.md                | Project overview        | First time setup       |
+| CONTRIBUTING.md          | Contribution guidelines | Before committing code |
+| docs/QUICK_START.md      | Get running quickly     | New team member        |
+| docs/SCRUMBAN_PROCESS.md | Scrumban workflow       | Team lead/PO           |
+| docs/API.md              | API reference           | Developing features    |
+| docs/ARCHITECTURE.md     | System design           | Understanding system   |
+| docs/FAQ.md              | Common questions        | When stuck             |
 
 ---
 

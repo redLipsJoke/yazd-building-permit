@@ -64,14 +64,14 @@ Backlog → Ready → In Progress → Review → Testing → Done
                      (WIP: 3)
 ```
 
-| Column | Meaning | WIP Limit | Entry Criteria |
-|--------|---------|-----------|---|
-| **Backlog** | All user stories | ∞ | Story defined, prioritized |
-| **Ready** | Approved, ready to work | ∞ | Product Owner approval, DoR met |
-| **In Progress** | Active development | 3 | Developer has capacity |
-| **Review** | Code review pending | ∞ | PR created, tests passing |
-| **Testing** | QA/Staging testing | ∞ | Code review approved |
-| **Done** | Completed & merged | ∞ | All acceptance criteria met |
+| Column          | Meaning                 | WIP Limit | Entry Criteria                  |
+| --------------- | ----------------------- | --------- | ------------------------------- |
+| **Backlog**     | All user stories        | ∞         | Story defined, prioritized      |
+| **Ready**       | Approved, ready to work | ∞         | Product Owner approval, DoR met |
+| **In Progress** | Active development      | 3         | Developer has capacity          |
+| **Review**      | Code review pending     | ∞         | PR created, tests passing       |
+| **Testing**     | QA/Staging testing      | ∞         | Code review approved            |
+| **Done**        | Completed & merged      | ∞         | All acceptance criteria met     |
 
 ### WIP (Work In Progress) Limit
 

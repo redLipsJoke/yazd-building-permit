@@ -135,13 +135,13 @@ git push origin --delete feature/your-branch
 
 ### What do the board columns mean?
 
-| Column | Status | Action |
-|--------|--------|--------|
-| Backlog | Not planned | Choose for sprint |
-| Ready | Approved | Start working |
-| In Progress | Being worked | Moving work |
-| Review | PR open | Get approval |
-| Done | Complete | Release |
+| Column      | Status       | Action            |
+| ----------- | ------------ | ----------------- |
+| Backlog     | Not planned  | Choose for sprint |
+| Ready       | Approved     | Start working     |
+| In Progress | Being worked | Moving work       |
+| Review      | PR open      | Get approval      |
+| Done        | Complete     | Release           |
 
 ### Why is there a WIP limit of 3?
 

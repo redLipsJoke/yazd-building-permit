@@ -25,25 +25,25 @@
 ## 📚 Documentation Files
 
 ### Project Overview
-| File | Purpose | Time | Audience |
-|------|---------|------|----------|
-| **README.md** | Project overview & setup | 5 min | Everyone |
-| **PROJECT_SUMMARY.md** | What was built & status | 10 min | Everyone |
-| **SETUP_COMPLETE.md** | Setup details & next steps | 15 min | Leads |
+| File                   | Purpose                    | Time   | Audience |
+| ---------------------- | -------------------------- | ------ | -------- |
+| **README.md**          | Project overview & setup   | 5 min  | Everyone |
+| **PROJECT_SUMMARY.md** | What was built & status    | 10 min | Everyone |
+| **SETUP_COMPLETE.md**  | Setup details & next steps | 15 min | Leads    |
 
 ### Getting Started
-| File | Purpose | Time | Audience |
-|------|---------|------|----------|
+| File                    | Purpose                   | Time   | Audience   |
+| ----------------------- | ------------------------- | ------ | ---------- |
 | **docs/QUICK_START.md** | Get running in 15 minutes | 15 min | Developers |
-| **docs/FAQ.md** | Common questions answered | 10 min | Everyone |
-| **CONTRIBUTING.md** | Contribution guidelines | 20 min | Developers |
+| **docs/FAQ.md**         | Common questions answered | 10 min | Everyone   |
+| **CONTRIBUTING.md**     | Contribution guidelines   | 20 min | Developers |
 
 ### Technical Reference
-| File | Purpose | Time | Audience |
-|------|---------|------|----------|
-| **docs/API.md** | Complete API documentation | 30 min | Developers |
-| **docs/ARCHITECTURE.md** | System design & structure | 20 min | Tech leads |
-| **docs/SCRUMBAN_PROCESS.md** | Workflow & processes | 25 min | Team leads |
+| File                         | Purpose                    | Time   | Audience   |
+| ---------------------------- | -------------------------- | ------ | ---------- |
+| **docs/API.md**              | Complete API documentation | 30 min | Developers |
+| **docs/ARCHITECTURE.md**     | System design & structure  | 20 min | Tech leads |
+| **docs/SCRUMBAN_PROCESS.md** | Workflow & processes       | 25 min | Team leads |
 
 ---
 
@@ -138,14 +138,14 @@ docs/
 
 ## 📊 Documentation Statistics
 
-| Category | Count | Files |
-|----------|-------|-------|
-| Documentation | 8 | README, CONTRIBUTING, SETUP_COMPLETE, PROJECT_SUMMARY, etc. |
-| API Reference | 1 | docs/API.md (with 11 examples) |
-| Guides | 4 | QUICK_START, SCRUMBAN_PROCESS, ARCHITECTURE, FAQ |
-| GitHub Templates | 6 | Issue templates + PR template |
-| Source Code | 8 | Models, controllers, routes, server |
-| Configuration | 3 | .env, .gitignore, package.json |
+| Category         | Count | Files                                                       |
+| ---------------- | ----- | ----------------------------------------------------------- |
+| Documentation    | 8     | README, CONTRIBUTING, SETUP_COMPLETE, PROJECT_SUMMARY, etc. |
+| API Reference    | 1     | docs/API.md (with 11 examples)                              |
+| Guides           | 4     | QUICK_START, SCRUMBAN_PROCESS, ARCHITECTURE, FAQ            |
+| GitHub Templates | 6     | Issue templates + PR template                               |
+| Source Code      | 8     | Models, controllers, routes, server                         |
+| Configuration    | 3     | .env, .gitignore, package.json                              |
 
 **Total**: 30+ files created
 
@@ -287,14 +287,14 @@ docs/
 
 ## ⏱️ Time to Complete
 
-| Activity | Time | Resources |
-|----------|------|-----------|
-| Read README | 5 min | README.md |
-| Local setup | 10 min | docs/QUICK_START.md |
-| Test API | 5 min | docs/API.md |
-| First commit | 15 min | CONTRIBUTING.md |
-| Understand process | 20 min | docs/SCRUMBAN_PROCESS.md |
-| Full onboarding | ~1 hour | All docs |
+| Activity           | Time    | Resources                |
+| ------------------ | ------- | ------------------------ |
+| Read README        | 5 min   | README.md                |
+| Local setup        | 10 min  | docs/QUICK_START.md      |
+| Test API           | 5 min   | docs/API.md              |
+| First commit       | 15 min  | CONTRIBUTING.md          |
+| Understand process | 20 min  | docs/SCRUMBAN_PROCESS.md |
+| Full onboarding    | ~1 hour | All docs                 |
 
 ---
 
@@ -355,18 +355,18 @@ Total: ~2 hours
 
 ## 💾 Key Concepts Explained In
 
-| Concept | Where to Read |
-|---------|---------------|
-| Scrumban | docs/SCRUMBAN_PROCESS.md, README.md |
-| User Stories | docs/SCRUMBAN_PROCESS.md, .github/ISSUE_TEMPLATE/user-story.md |
-| Sprint | docs/SCRUMBAN_PROCESS.md |
-| WIP Limits | docs/SCRUMBAN_PROCESS.md, docs/FAQ.md |
-| REST API | docs/ARCHITECTURE.md, docs/API.md |
-| MongoDB | docs/ARCHITECTURE.md, src/models/ |
-| Git Workflow | CONTRIBUTING.md, docs/QUICK_START.md |
-| Branches | CONTRIBUTING.md, docs/FAQ.md |
-| Pull Requests | CONTRIBUTING.md, .github/PULL_REQUEST_TEMPLATE.md |
-| CI/CD | .github/workflows/, SETUP_COMPLETE.md |
+| Concept       | Where to Read                                                  |
+| ------------- | -------------------------------------------------------------- |
+| Scrumban      | docs/SCRUMBAN_PROCESS.md, README.md                            |
+| User Stories  | docs/SCRUMBAN_PROCESS.md, .github/ISSUE_TEMPLATE/user-story.md |
+| Sprint        | docs/SCRUMBAN_PROCESS.md                                       |
+| WIP Limits    | docs/SCRUMBAN_PROCESS.md, docs/FAQ.md                          |
+| REST API      | docs/ARCHITECTURE.md, docs/API.md                              |
+| MongoDB       | docs/ARCHITECTURE.md, src/models/                              |
+| Git Workflow  | CONTRIBUTING.md, docs/QUICK_START.md                           |
+| Branches      | CONTRIBUTING.md, docs/FAQ.md                                   |
+| Pull Requests | CONTRIBUTING.md, .github/PULL_REQUEST_TEMPLATE.md              |
+| CI/CD         | .github/workflows/, SETUP_COMPLETE.md                          |
 
 ---
 
@@ -408,17 +408,17 @@ Total: ~2 hours
 
 ## 📞 Questions?
 
-| Question | Answer Location |
-|----------|-----------------|
-| How do I run this locally? | docs/QUICK_START.md |
-| What are the endpoints? | docs/API.md |
-| How do I commit code? | CONTRIBUTING.md |
-| What's the workflow? | docs/SCRUMBAN_PROCESS.md |
-| I'm confused about X | docs/FAQ.md |
-| How does Scrumban work? | docs/SCRUMBAN_PROCESS.md |
-| What's the architecture? | docs/ARCHITECTURE.md |
-| How do I review code? | CONTRIBUTING.md (Code Review) |
-| How do I fix conflicts? | docs/FAQ.md (Troubleshooting) |
+| Question                   | Answer Location               |
+| -------------------------- | ----------------------------- |
+| How do I run this locally? | docs/QUICK_START.md           |
+| What are the endpoints?    | docs/API.md                   |
+| How do I commit code?      | CONTRIBUTING.md               |
+| What's the workflow?       | docs/SCRUMBAN_PROCESS.md      |
+| I'm confused about X       | docs/FAQ.md                   |
+| How does Scrumban work?    | docs/SCRUMBAN_PROCESS.md      |
+| What's the architecture?   | docs/ARCHITECTURE.md          |
+| How do I review code?      | CONTRIBUTING.md (Code Review) |
+| How do I fix conflicts?    | docs/FAQ.md (Troubleshooting) |
 
 ---
 
