@@ -1,0 +1,69 @@
+name: Scrumban Board Automation
+
+on:
+  issues:
+    types: [opened, labeled, assigned]
+  pull_request:
+    types: [opened, ready_for_review, review_requested]
+  pull_request_review:
+    types: [submitted]
+
+jobs:
+  manage-board:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - uses: actions/github-script@v6
+        with:
+          script: |
+            const issue = context.payload.issue;
+            const pr = context.payload.pull_request;
+            
+            // Log activity for board management
+            console.log('📊 Scrumban Event Detected');
+            
+            if (issue) {
+              console.log(`Issue #${issue.number}: ${issue.title}`);
+              console.log(`Labels: ${issue.labels.map(l => l.name).join(', ')}`);
+            }
+            
+            if (pr) {
+              console.log(`PR #${pr.number}: ${pr.title}`);
+              console.log(`Status: ${pr.draft ? 'Draft' : 'Ready for Review'}`);
+            }
+
+  auto-assign-reviewer:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request' && github.event.action == 'opened'
+    
+    steps:
+      - name: Request reviewers
+        uses: actions/github-script@v6
+        with:
+          script: |
+            github.rest.pulls.requestReviewers({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: context.issue.number,
+              reviewers: [] // Add team members here
+            }).catch(() => {
+              console.log('No reviewers configured');
+            });
+
+  update-issue-on-pr:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    
+    steps:
+      - name: Link PR to Issue
+        uses: actions/github-script@v6
+        with:
+          script: |
+            const pr = context.payload.pull_request;
+            const body = pr.body;
+            
+            // Extract issue number from PR body (format: Closes #123)
+            const issueMatch = body?.match(/#(\d+)/);
+            if (issueMatch) {
+              console.log(`✅ Linked to issue #${issueMatch[1]}`);
+            }
